@@ -97,13 +97,13 @@ strong { color: var(--c-white); font-weight: 600; }
 .btn {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-family: var(--f-body);
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  padding: 14px 32px;
+  padding: 11px 24px;
   border-radius: var(--radius);
   border: 1px solid transparent;
   cursor: pointer;
